@@ -1,6 +1,5 @@
-## Hi there 👋
 
-<!--# Khalid Ahmed
+Khalid Ahmed
 
 I'm a self-taught developer and designer with a strong interest in Artificial Intelligence, Machine Learning, and Data Science.
 
