@@ -1,9 +1,9 @@
 
 Khalid Ahmed
 
-I'm a self-taught developer and designer with a strong interest in Artificial Intelligence, Machine Learning, and Data Science.
+I'm a self-taught developer and designer with a strong interest in Artificial Intelligence, Machine Learning, and Data .
 
-Currently, I'm focused on learning AI engineering, Natural Language Processing (NLP), and building intelligent software solutions.
+Currently, I'm focused on learning AI , Natural Language Processing (NLP), and building intelligent software solutions.
 
 I'm also interested in developing technology for the Somali language and contributing to open-source projects.
 
@@ -18,7 +18,7 @@ I'm also interested in developing technology for the Somali language and contrib
 
 ### Technologies
 
-Python, JavaScript, HTML, CSS, React, NumPy, Pandas, Git and GitHub.
+Python,  HTML, CSS,  NumPy, Pandas, Git and GitHub.
 
 ### Projects
 
