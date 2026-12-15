@@ -22,7 +22,7 @@ Python,  HTML, CSS,  NumPy, Pandas, Git and GitHub.
 
 ### Projects
 
-- **EMufti AI** — An Islamic AI assistant and Quran learning platform.
+- emufti.tech — An Islamic AI assistant and Quran learning platform.
 
 ### Connect with me
 
