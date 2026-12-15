@@ -23,6 +23,7 @@ Python,  HTML, CSS,  NumPy, Pandas, Git and GitHub.
 ### Projects
 
 - emufti.tech — An Islamic AI assistant and Quran learning platform.
+- sommath- A Somali-language Python mathematics library
 
 ### Connect with me
 
